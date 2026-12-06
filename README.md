@@ -33,13 +33,13 @@ Salva il link tra i preferiti. Sul telefono: menu del browser → **Aggiungi a s
 
 Con l'app Android entri con l'**impronta**, scansioni gli scontrini e ricevi la proposta dei **pagamenti letti dalle notifiche** della banca.
 
-1. Scarica **BilancioCasa.apk** dall'ultima versione in **[Releases](../../releases/latest)**.
+1. Dal telefono scarica 👉 **[BilancioCasa.apk](https://github.com/geomlucaferrari88-svg/bilancio-casa/raw/main/android/BilancioCasa.apk)** (versione 1.0.4).
 2. Aprilo e consenti l'installazione da questa origine. Se compare Play Protect: **Installa comunque**.
 3. Al primo avvio incolla il **link della tua app** (punto 3 sopra).
 
 Per i pagamenti dalle notifiche: Impostazioni → *Pagamenti dalle notifiche* → **Consenti**. Se l'interruttore è grigio: Info app → menu ⋮ → **Consenti impostazioni con restrizioni**, poi riprova.
 
-Per aggiornare l'app Android scarica il nuovo APK da Releases e installalo sopra: i dati restano.
+Per aggiornare l'app Android scarica di nuovo l'APK dallo stesso link e installalo sopra: i dati restano.
 
 ---
 
@@ -54,6 +54,6 @@ Non devi fare niente: la tua copia scarica da qui l'ultima versione dell'app e, 
 | `app/` | l'app (`BilancioCasa-app.html`) che ogni copia scarica |
 | `server/` | il codice Apps Script con la versione (`BilancioCasa-server.json`) usato per installare e aggiornare le copie |
 | `installatore/` | il codice dell'installatore |
-| Releases | l'app Android (`BilancioCasa.apk`) |
+| `android/` | l'app Android (`BilancioCasa.apk`) |
 
 Qui non ci sono dati personali, password o link privati.
