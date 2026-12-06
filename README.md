@@ -1,8 +1,8 @@
-# Bilancio Casa
+# Euroscopio Domestico
 
-App per le finanze di casa: movimenti, saldi giorno per giorno, carte di credito con plafond, finanziamenti, spese fisse, scontrini letti con la fotocamera.
+App per le finanze di casa (prima si chiamava Bilancio Casa): movimenti, saldi giorno per giorno, carte di credito con plafond, finanziamenti, spese fisse, scontrini letti con la fotocamera.
 
-**Ognuno ha i suoi dati**: entri con il tuo account Google e l'app salva tutto nel foglio "Bilancio Casa" sul *tuo* Google Drive. Li ritrovi dal computer, dal telefono e da qualsiasi browser. Nessun altro, nemmeno chi ha scritto l'app, può vederli. L'app può vedere solo i file che crea lei, non il resto del tuo Drive.
+**Ognuno ha i suoi dati**: entri con il tuo account Google e l'app salva tutto in un foglio sul *tuo* Google Drive. Li ritrovi dal computer, dal telefono e da qualsiasi browser. Nessun altro, nemmeno chi ha scritto l'app, può vederli. L'app può vedere solo i file che crea lei, non il resto del tuo Drive.
 
 ---
 
@@ -10,7 +10,7 @@ App per le finanze di casa: movimenti, saldi giorno per giorno, carte di credito
 
 👉 **Apri [geomlucaferrari88-svg.github.io/bilancio-casa](https://geomlucaferrari88-svg.github.io/bilancio-casa/)** e premi **Accedi con Google**.
 
-Fatto. Al primo accesso l'app crea il foglio "Bilancio Casa" nel tuo Drive.
+Fatto. Al primo accesso l'app crea il foglio "Euroscopio Domestico" nel tuo Drive.
 
 - **Sul computer**: salva il link tra i preferiti.
 - **Su iPhone**: apri il link con Safari → pulsante Condividi → **Aggiungi alla schermata Home**.
@@ -20,7 +20,7 @@ Fatto. Al primo accesso l'app crea il foglio "Bilancio Casa" nel tuo Drive.
 
 Con l'app Android entri con l'**impronta**, scansioni gli scontrini e ricevi la proposta dei **pagamenti letti dalle notifiche** della banca.
 
-1. Dal telefono scarica 👉 **[BilancioCasa.apk](https://github.com/geomlucaferrari88-svg/bilancio-casa/raw/main/android/BilancioCasa.apk)** (versione 1.0.5).
+1. Dal telefono scarica 👉 **[EuroscopioDomestico.apk](https://github.com/geomlucaferrari88-svg/bilancio-casa/raw/main/android/EuroscopioDomestico.apk)** (versione 1.0.9).
 2. Aprilo e consenti l'installazione da questa origine. Se compare Play Protect: **Installa comunque**.
 3. Apri l'app e premi **Accedi con Google**.
 
@@ -40,6 +40,6 @@ Non devi fare niente: l'app si aggiorna da sola ogni volta che viene pubblicata 
 |---|---|
 | `index.html`, `manifest.webmanifest`, `icone/` | l'app (pubblicata con GitHub Pages) |
 | `privacy.html` | l'informativa sulla privacy |
-| `android/` | l'app Android (`BilancioCasa.apk`) |
+| `android/` | l'app Android (`EuroscopioDomestico.apk`) |
 
 Qui non ci sono dati personali né password.

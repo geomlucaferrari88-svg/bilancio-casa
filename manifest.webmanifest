@@ -1,6 +1,6 @@
 {
-  "name": "Bilancio Casa",
-  "short_name": "Bilancio",
+  "name": "Euroscopio Domestico",
+  "short_name": "Euroscopio",
   "description": "Le finanze di casa: movimenti, saldi, carte, finanziamenti. I dati restano nel tuo Google Drive.",
   "start_url": "./",
   "scope": "./",
@@ -9,8 +9,21 @@
   "theme_color": "#2b2f36",
   "lang": "it",
   "icons": [
-    {"src": "icone/icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icone/icon-512.png", "sizes": "512x512", "type": "image/png"},
-    {"src": "icone/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "icone/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icone/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icone/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
