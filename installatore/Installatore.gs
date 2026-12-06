@@ -3,8 +3,11 @@
  * Crea nel Drive di chi apre la pagina: il Google Sheet dei dati, lo script con il codice di Bilancio Casa
  * e la web app pubblicata; poi gli manda il link per email.
  *
- * Pubblicazione (una volta, da Luca): Esegui il deployment → Nuovo deployment → App web
- *   Esegui come: Utente che accede all'app web     Chi ha accesso: Chiunque abbia un account Google
+ * Due modi di usarlo:
+ *  A) come pagina web (quello di Luca): Esegui il deployment → Nuovo deployment → App web,
+ *     Esegui come: Utente che accede all'app web, Chi ha accesso: Chiunque abbia un account Google.
+ *  B) da solo, senza dipendere da nessuno: su script.new incolla questo file e appsscript.json,
+ *     scegli la funzione installaDaEditor e premi Esegui. I link compaiono nel Registro e arrivano per email.
  */
 const SORGENTE = 'https://script.google.com/macros/s/AKfycbzgXocgN0E30htjvbeOxkhnbRlWbTcZFC6MyGfkPyMm-ERbdeCS9GYxZ3gA5FunbBdh/exec';
 
@@ -83,6 +86,25 @@ function installa() {
   } catch (err) { info.mailErrore = String(err); }
   return info;
 }
+// modo B: eseguita dall'editor di Apps Script
+function installaDaEditor() {
+  const p = PropertiesService.getUserProperties().getProperty('installazione');
+  if (p) {
+    const x = JSON.parse(p);
+    console.log('Bilancio Casa è già installata (' + x.data.slice(0, 10) + ').\nLink dell\'app: ' + x.url + '\nPer reinstallare da capo esegui prima la funzione dimenticaInstallazione.');
+    return;
+  }
+  let info;
+  try { info = installa(); }
+  catch (err) {
+    if (String(err).indexOf('API_DISATTIVA') >= 0) throw new Error('Attiva prima "Google Apps Script API" su https://script.google.com/home/usersettings, poi riesegui.');
+    throw err;
+  }
+  console.log('✅ Bilancio Casa installata!\n\n1) PRIMA APERTURA (password, email, Authenticator):\n' + info.link +
+    '\n\n2) LINK DA USARE SEMPRE DOPO (preferiti, app Android):\n' + info.url + '\n\nFoglio dei dati: ' + info.foglio +
+    (info.mailErrore ? '' : '\n\nGli stessi link ti sono arrivati per email.'));
+}
+function dimenticaInstallazione() { PropertiesService.getUserProperties().deleteProperty('installazione'); console.log('Fatto: ora puoi rieseguire installaDaEditor.'); }
 function DriveTrash_(ss) { try { DriveApp.getFileById(ss.getId()).setTrashed(true); } catch (e) {} }
 
 const PAGINA_ = `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

@@ -27,6 +27,18 @@ Apri il link e scegli:
 
 Salva il link tra i preferiti. Sul telefono: menu del browser → **Aggiungi a schermata Home**.
 
+### In alternativa: installazione direttamente da qui
+Se il link dell'installatore non funziona, puoi installare tutto da solo con il codice di questo repository:
+
+1. Fai il punto 1 qui sopra (API attiva).
+2. Apri <https://script.new>: si crea un progetto Apps Script vuoto. Dagli un nome, ad esempio "Installa Bilancio Casa".
+3. Apri **[installatore/Installatore.gs](installatore/Installatore.gs)**, premi l'icona **Copia** (in alto a destra del codice) e incollalo nell'editor **al posto di tutto** il contenuto di `Codice.gs`.
+4. Nell'editor: ⚙️ **Impostazioni progetto** → spunta **"Mostra il file manifest appsscript.json"**. Torna all'editor, apri `appsscript.json` e sostituisci tutto con il contenuto di **[installatore/appsscript.json](installatore/appsscript.json)**.
+5. Salva (💾), scegli la funzione **`installaDaEditor`** nel menu in alto e premi **Esegui**. Autorizza (Avanzate → Vai a … → Consenti).
+6. Nel **Registro di esecuzione** compaiono i due link (arrivano anche per email): prosegui dal punto 4 qui sopra.
+
+Il progetto "Installa Bilancio Casa" dopo puoi cancellarlo.
+
 ---
 
 ## App Android (facoltativa)
@@ -53,7 +65,7 @@ Non devi fare niente: la tua copia scarica da qui l'ultima versione dell'app e, 
 |---|---|
 | `app/` | l'app (`BilancioCasa-app.html`) che ogni copia scarica |
 | `server/` | il codice Apps Script con la versione (`BilancioCasa-server.json`) usato per installare e aggiornare le copie |
-| `installatore/` | il codice dell'installatore |
+| `installatore/` | l'installatore: pubblicato come pagina web (link sopra) oppure da eseguire tu da script.new |
 | `android/` | l'app Android (`BilancioCasa.apk`) |
 
 Qui non ci sono dati personali, password o link privati.
