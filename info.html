@@ -39,8 +39,19 @@ footer{text-align:center;color:#666;font-size:13px;padding:0 20px 30px}
   </div>
   <div class="card"><h2>Perché chiede l'accesso a Google</h2>
     <p>Entri con il tuo account Google perché i dati vengono salvati nel <b>tuo</b> Google Drive, in un foglio di calcolo creato dall'app: così li ritrovi dal computer, dal telefono e da qualsiasi browser.</p>
-    <p>L'app chiede solo il permesso <b>drive.file</b>: può vedere e modificare <b>esclusivamente i file che crea lei</b> (il foglio dei dati e la cartella delle foto degli scontrini), non il resto del tuo Drive. Usa il tuo indirizzo email solo per mostrarti con quale account sei entrato.</p>
+    <p>L'app chiede solo il permesso <b>drive.file</b>: può vedere e modificare <b>esclusivamente i file che crea lei</b> (il foglio dei dati, la cartella delle foto degli scontrini e la cartella dei backup), non il resto del tuo Drive. Usa il tuo indirizzo email solo per mostrarti con quale account sei entrato.</p>
     <p>Non esistono altri server: i dati vanno direttamente dal tuo dispositivo a Google. Chi ha scritto l'app non li vede e non li riceve.</p>
+  </div>
+  <div class="card"><h2>I tuoi file su Google Drive</h2>
+    <p>L'app crea e usa solo questi tre elementi nel tuo Drive:</p>
+    <ul>
+      <li><b>Euroscopio Domestico</b>: il foglio con tutti i tuoi dati (il foglio nascosto <i>_DB</i> non va modificato a mano; "Movimenti" e "Spese fisse" sono una copia leggibile).</li>
+      <li><b>Euroscopio Domestico - Scontrini</b>: le foto degli scontrini scansionati.</li>
+      <li><b>Backup dati</b>: i backup completi (file JSON) fatti con "Backup nel Drive" o prima di una pulizia dei dati.</li>
+    </ul>
+    <p><b>Puoi spostarli e rinominarli</b> come vuoi, anche dentro altre cartelle: l'app li riconosce da un'etichetta interna, non dal nome o dal percorso.</p>
+    <p><b>Non eliminarli e non metterli nel cestino.</b> Se elimini il foglio dei dati l'app ne crea uno nuovo vuoto (i dati restano solo sui dispositivi finché non li reimporti da un backup); se elimini una cartella, al prossimo uso ne crea una nuova nella radice del Drive. Un file <b>copiato</b> con "Crea una copia" non viene usato dall'app.</p>
+    <p>Per ripristinare un backup: scaricalo dalla cartella <b>Backup dati</b> e importalo dall'app in Impostazioni → Dati → <b>Importa file JSON</b>.</p>
   </div>
   <div class="card"><h2>Come si usa</h2>
     <ul>

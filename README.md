@@ -28,6 +28,21 @@ Per i pagamenti dalle notifiche: Impostazioni → *Pagamenti dalle notifiche* �
 
 L'app Android mostra sempre l'ultima versione della pagina. L'APK va riscaricato solo quando cambia la parte Android (lo trovi qui, stesso link): installalo sopra, i dati restano.
 
+## I tuoi file su Google Drive
+
+L'app crea e usa solo questi elementi nel tuo Drive:
+
+| Elemento | Cosa contiene |
+|---|---|
+| Foglio **Euroscopio Domestico** | tutti i tuoi dati (il foglio nascosto *_DB* non va toccato; "Movimenti" e "Spese fisse" sono una copia leggibile) |
+| Cartella **Euroscopio Domestico - Scontrini** | le foto degli scontrini |
+| Cartella **Backup dati** | i backup completi (JSON) fatti con "Backup nel Drive" o prima di una pulizia |
+
+- ✅ **Puoi spostarli e rinominarli**, anche dentro altre cartelle: l'app li riconosce da un'etichetta interna, non dal nome o dal percorso.
+- ⛔ **Non eliminarli e non metterli nel cestino**: se elimini il foglio, l'app ne crea uno nuovo vuoto (poi reimporti un backup); se elimini una cartella, ne crea una nuova nella radice del Drive.
+- ⚠️ Una **copia** fatta con "Crea una copia" non viene usata dall'app.
+- 🔁 **Ripristino**: scarica il backup dalla cartella *Backup dati* e importalo in Impostazioni → Dati → **Importa file JSON**.
+
 ## Aggiornamenti
 
 Non devi fare niente: l'app si aggiorna da sola ogni volta che viene pubblicata una nuova versione qui.
