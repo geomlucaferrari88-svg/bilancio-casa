@@ -32,13 +32,6 @@ L'app Android mostra sempre l'ultima versione della pagina. L'APK va riscaricato
 
 Non devi fare niente: l'app si aggiorna da sola ogni volta che viene pubblicata una nuova versione qui.
 
-## Passare dalla versione vecchia (link script.google.com)
-
-1. Apri il vecchio link → Impostazioni → **Esporta backup JSON**.
-2. Apri il nuovo link, entra con Google → Impostazioni → **Importa file JSON**.
-
-I dati finiscono nel nuovo foglio "Bilancio Casa". Il vecchio foglio resta dov'era, intatto.
-
 ---
 
 ## Cosa c'è in questo repository
@@ -46,7 +39,7 @@ I dati finiscono nel nuovo foglio "Bilancio Casa". Il vecchio foglio resta dov'e
 | File / cartella | Contenuto |
 |---|---|
 | `index.html`, `manifest.webmanifest`, `icone/` | l'app (pubblicata con GitHub Pages) |
+| `privacy.html` | l'informativa sulla privacy |
 | `android/` | l'app Android (`BilancioCasa.apk`) |
-| `app/`, `server/`, `installatore/` | la versione vecchia basata su Apps Script: resta solo per chi non è ancora passato alla nuova |
 
 Qui non ci sono dati personali né password.
