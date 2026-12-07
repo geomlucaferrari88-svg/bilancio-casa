@@ -20,7 +20,7 @@ Fatto. Al primo accesso l'app crea il foglio "Euroscopio Domestico" nel tuo Driv
 
 Con l'app Android entri con l'**impronta**, scansioni gli scontrini e ricevi la proposta dei **pagamenti letti dalle notifiche** della banca.
 
-1. Dal telefono scarica 👉 **[EuroscopioDomestico.apk](https://github.com/geomlucaferrari88-svg/bilancio-casa/raw/main/android/EuroscopioDomestico.apk)** (versione 1.0.9).
+1. Dal telefono scarica 👉 **[EuroscopioDomestico.apk](https://github.com/geomlucaferrari88-svg/bilancio-casa/raw/main/android/EuroscopioDomestico.apk)** (versione 1.0.51).
 2. Aprilo e consenti l'installazione da questa origine. Se compare Play Protect: **Installa comunque**.
 3. Apri l'app e premi **Accedi con Google**.
 
